@@ -1,0 +1,13 @@
+0000000000000000000000000000000000000000 8bedf66cf5f69ebff6e803af5bf7e162236e5457 zeynepersoz <zeynepersoz@trakya.edu.tr> 1777599958 +0300	branch: Created from origin/ai
+8bedf66cf5f69ebff6e803af5bf7e162236e5457 c5c87170508d7ce89fb511c665438ed6385207f4 zeynepersoz <zeynepersoz@trakya.edu.tr> 1777599959 +0300	commit: feat: finalize AI microservice memory and frontend compatibility
+c5c87170508d7ce89fb511c665438ed6385207f4 6d1c15509d4b47dfdef2b8c1fc554c15298fc391 zeynepersoz <zeynepersoz@trakya.edu.tr> 1777801658 +0300	commit: fix: add synthetic ML risk reason and expand strict keyword rules
+6d1c15509d4b47dfdef2b8c1fc554c15298fc391 41a65d9edb178135cc40c2de2120ba42ff01aaae zeynepersoz <zeynepersoz@trakya.edu.tr> 1777801703 +0300	pull --rebase origin ai (finish): refs/heads/ai onto a7296df81180cced09a5c29043ced3f0f9cb1bc2
+41a65d9edb178135cc40c2de2120ba42ff01aaae 11cc26e51eb3149f7646e5699a7dca386cb246a0 zeynepersoz <zeynepersoz@trakya.edu.tr> 1777805051 +0300	commit: fix: resolve risk_level and score rounding mismatch causing empty reason
+11cc26e51eb3149f7646e5699a7dca386cb246a0 c864a38034ef494cc1c3b0ae5162f66a639aca9e zeynepersoz <zeynepersoz@trakya.edu.tr> 1777810361 +0300	commit (amend): fix: resolve risk_level and score rounding mismatch causing empty reason
+c864a38034ef494cc1c3b0ae5162f66a639aca9e be0c626439c7941c540f7500272e8a4147bbb8e1 zeynepersoz <zeynepersoz@trakya.edu.tr> 1777810492 +0300	commit: refactor: apply security, async execution, memory constraints, and architecture fixes
+be0c626439c7941c540f7500272e8a4147bbb8e1 c5207545055c9431c7944d43deba3f4252225586 zeynepersoz <zeynepersoz@trakya.edu.tr> 1777812643 +0300	commit: feat: add docx support for robust text extraction
+c5207545055c9431c7944d43deba3f4252225586 67ebb2f7f3799de76ac157ae4d0a2290d5006df5 zeynepersoz <zeynepersoz@trakya.edu.tr> 1777817224 +0300	commit: fix: truncate text for groq rate limits and increase max score
+67ebb2f7f3799de76ac157ae4d0a2290d5006df5 47d12742ae1ffcd187915da4c2fb708cedceae8e zeynepersoz <zeynepersoz@trakya.edu.tr> 1777817989 +0300	commit: fix: map label to clause_type
+47d12742ae1ffcd187915da4c2fb708cedceae8e 38268857f4fa38eb9b9941f3eddb6b9be2d6290c zeynepersoz <zeynepersoz@trakya.edu.tr> 1777819137 +0300	commit: feat: Add Groq API Key rotation and OpenAI fallback for rate limits
+38268857f4fa38eb9b9941f3eddb6b9be2d6290c 5f4f336b618df4ad28da34ca02414365b29a0197 zeynepersoz <zeynepersoz@trakya.edu.tr> 1777824284 +0300	commit: feat: Add GROQ_CHAT_API_KEY for chatbot to prevent global token limit issues
+5f4f336b618df4ad28da34ca02414365b29a0197 42234f04d0c8431a31f4a4ae77883c71d9c7711b zeynepersoz <zeynepersoz@trakya.edu.tr> 1777828049 +0300	commit: Fix API key comma parsing and Rule Engine overwrite issues

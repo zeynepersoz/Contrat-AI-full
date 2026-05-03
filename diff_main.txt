@@ -1,0 +1,20 @@
+114c114
+<                 final_risk_score = max(final_risk_score, 0.85)
+---
+>                 final_risk_score = max(final_risk_score, 0.95)
+138c138
+<                 label=None,
+---
+>                 label=clause.clause_type or "other",
+176a177,180
+>     elif filename.lower().endswith(".docx"):
+>         import docx
+>         doc = docx.Document(io.BytesIO(content))
+>         return "\n".join([para.text for para in doc.paragraphs])
+224c228,231
+<     # We pass groq here as default, but you can change it if you like
+---
+>     # Groq TPM limitini aşmamak için çok uzun metinleri kırpıyoruz (yaklaşık 8000 token = 25000 karakter)
+>     if len(text) > 25000:
+>         text = text[:25000] + "\n\n... [SÖZLEŞMENİN GERİ KALANI ÇOK UZUN OLDUĞU İÇİN KESİLDİ] ..."
+> 
